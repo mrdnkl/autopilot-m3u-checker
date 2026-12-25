@@ -26,13 +26,13 @@ jobs:
 
       - name: Commit and push live playlist
         run: |
-          if ! compgen -G "live_*.m3u" > /dev/null; then
+          if ! compgen -G "Outputs/live_*.m3u" > /dev/null; then
             echo "No reachable streams found; no live playlists were created."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- live_*.m3u
+          git add -- Outputs/live_*.m3u
           if ! git diff --staged --quiet; then
             git commit -m "Auto update live playlists"
             git push
