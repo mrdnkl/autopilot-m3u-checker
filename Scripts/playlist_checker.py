@@ -20,7 +20,7 @@ PLAYLIST_SOURCES = [
 
 # Set each category to True to include it or False to exclude it.
 CATEGORY_ENABLED = {
-    "sports": False,
+    "sports": True,
     "news": False,
     "entertainment": False,
     "movies": False,
