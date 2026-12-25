@@ -15,31 +15,60 @@ from urllib.request import Request, urlopen
 
 # Add any number of remote M3U, M3U8, or plain-text URL-list sources here.
 PLAYLIST_SOURCES = [
-    "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.m3u",
+    "https://iptv-org.github.io/iptv/index.m3u",
 ]
 
 # Set each category to True to include it or False to exclude it.
 CATEGORY_ENABLED = {
-    "sports": True,
+    "sports": False,
     "news": False,
-    "entertainment": True,
-    "general": True,
+    "entertainment": False,
+    "movies": False,
+    "music": False,
+    "religious": False,
+    "kids": False,
+    "documentary": False,
+    "education": False,
+    "series": False,
+    "culture": False,
+    "lifestyle": False,
+    "comedy": False,
+    "animation": False,
+    "classic": False,
+    "shop": False,
+    "business": False,
+    "outdoor": False,
+    "travel": False,
+    "cooking": False,
+    "family": False,
+    "auto": False,
+    "public": False,
+    "science": False,
+    "weather": False,
+    "relax": False,
+    "legislative": False,
+    "interactive": False,
+    "undefined": False,
+    "general": False,
 }
 
 # Match these terms in group-title first, then fall back to the channel name.
 CATEGORY_KEYWORDS = {
-    "sports": ("sports", "football", "cricket", "tennis", "soccer"),
+    "sports": ("sports","sport","olahraga","spor","football","deportes","futbol","futebol","fussball","soccer","cricket","tennis","basketball","nba","nfl","mlb","badminton","volleyball","espn","sky sport","premier league","laliga","la liga","copa del rey","bundesliga","eredivise","ligamx","movistar","epl","efl","ucl","uel","fa cup","carabao cup","calcio","serie a","coppa italia","league","ligue","ligue1","champion league","europa league","conmebol","afcon","afc","dazn","telemundo","universo","tudn","spotv","cazetv","fubo","tsn","tnt sports","fancode","sony ten","starzplay","sportv","supersport","starsport","sportsnet","fifa","uefa","usa network","stan sport","premium",),
     "news": ("news",),
     "entertainment": ("entertainment",),
 }
 
-OUTPUT_DIRECTORY = "."
+OUTPUT_DIRECTORY = Path("output") 
+# Set True for generated all playlist output.
 GENERATE_COMBINED_PLAYLIST = False
 COMBINED_OUTPUT_FILE = "live_combined.m3u"
 # Hostnames whose streams are included without reachability checks.
+# Format: ("69.69.69.69","example.com",)
 BLACKLISTED_DOMAINS = ()
 # When non-empty, only these domains and their subdomains are included/checked.
 # Leave empty to allow streams from any domain.
+# Format: ("69.69.69.69","example.com",)
 ALLOWLISTED_DOMAINS = ()
 REQUEST_TIMEOUT = 25
 MAX_WORKERS = 12
