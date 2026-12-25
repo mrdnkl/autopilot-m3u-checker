@@ -1,0 +1,41 @@
+name: Live Playlist Checker
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check-live-playlists:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Check and update live playlist
+        run: python Scripts/playlist_checker.py
+
+      - name: Commit and push live playlist
+        run: |
+          if ! compgen -G "live_*.m3u" > /dev/null; then
+            echo "No reachable streams found; no live playlists were created."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- live_*.m3u
+          if ! git diff --staged --quiet; then
+            git commit -m "Auto update live playlists"
+            git push
+          else
+            echo "No changes to live playlists"
+          fi
