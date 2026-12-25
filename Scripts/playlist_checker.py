@@ -49,7 +49,7 @@ CATEGORY_ENABLED = {
     "legislative": False,
     "interactive": False,
     "undefined": False,
-    "general": False,
+    "general": True,
 }
 
 # Match these terms in group-title first, then fall back to the channel name.
