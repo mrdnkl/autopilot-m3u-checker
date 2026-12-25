@@ -59,7 +59,7 @@ CATEGORY_KEYWORDS = {
     "entertainment": ("entertainment",),
 }
 
-OUTPUT_DIRECTORY = Path("Outputs") 
+OUTPUT_DIRECTORY = "Outputs"
 # Set True for generated all playlist output.
 GENERATE_COMBINED_PLAYLIST = True
 COMBINED_OUTPUT_FILE = "live_combined.m3u"
