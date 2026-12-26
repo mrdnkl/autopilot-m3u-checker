@@ -69,7 +69,7 @@ BLACKLISTED_DOMAINS = ()
 # When non-empty, only these domains and their subdomains are included/checked.
 # Leave empty to allow streams from any domain.
 # Format: ("69.69.69.69","example.com",)
-ALLOWLISTED_DOMAINS = ("omxx.net",)
+ALLOWLISTED_DOMAINS = ("aynaott.com","omxx.net",)
 REQUEST_TIMEOUT = 25
 MAX_WORKERS = 12
 MAX_ATTEMPTS = 3
