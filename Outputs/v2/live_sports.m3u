@@ -1,0 +1,774 @@
+#EXTM3U
+# Time Checked: 2026-12-26 19:31:01 (ID Time)
+# Streams Count: 257
+
+#EXTINF:-1 tvg-id="dlhd_58" tvg-name="5Sport 4K (1080p)" group-title="Deportes",5Sport 4K (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_59" tvg-name="5Sport" group-title="Deportes",5Sport
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_129" tvg-name="30A Golf Kingdom (720p)" group-title="Deportes",30A Golf Kingdom (720p)
+https://30a-tv.com/feeds/vidaa/golf.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_203" tvg-name="A Spor SD (1080p)" group-title="General",A Spor SD (1080p)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_329" tvg-name="ACI Sport TV SD (1080p)" group-title="Deportes",ACI Sport TV SD (1080p)
+https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_393" tvg-name="Africa 24 Sport (1080p)" group-title="Deportes",Africa 24 Sport (1080p)
+https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_467" tvg-name="Al Iraqia Sport (720p)" group-title="Deportes",Al Iraqia Sport (720p)
+https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_747" tvg-name="AntenaSport" group-title="Deportes",AntenaSport
+https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_862" tvg-name="AS3 Sport TV (1080p)" group-title="Deportes",AS3 Sport TV (1080p)
+https://streamtv.as3sport.online:3394/hybrid/play.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_894" tvg-name="Astrahan.Ru Sport (720p)" group-title="Deportes",Astrahan.Ru Sport (720p)
+https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1049" tvg-name="Bahrain Sports 1 (720p) [Not 24/7]" group-title="Deportes",Bahrain Sports 1 (720p) [Not 24/7]
+https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1050" tvg-name="Bahrain Sports 2 (720p) [Not 24/7]" group-title="Deportes",Bahrain Sports 2 (720p) [Not 24/7]
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1202" tvg-name="beIN 4K (2160p)" group-title="Deportes",beIN 4K (2160p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1203" tvg-name="beIN Drama 1 (720p)" group-title="Deportes",beIN Drama 1 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1204" tvg-name="beIN Gourmet (720p)" group-title="Deportes",beIN Gourmet (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1205" tvg-name="beIN Movies 1 Premiere (720p)" group-title="Deportes",beIN Movies 1 Premiere (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1206" tvg-name="beIN Movies 2 Action (720p)" group-title="Deportes",beIN Movies 2 Action (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1207" tvg-name="beIN Movies 3 Drama (720p)" group-title="Deportes",beIN Movies 3 Drama (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1208" tvg-name="beIN Movies 4 Family (720p)" group-title="Deportes",beIN Movies 4 Family (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1209" tvg-name="beIN Series 1 (720p)" group-title="Deportes",beIN Series 1 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1210" tvg-name="beIN Series 2 (720p)" group-title="Deportes",beIN Series 2 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1211" tvg-name="beIN Sports 1 (720p)" group-title="Deportes",beIN Sports 1 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1212" tvg-name="beIN Sports 1 France (1080p)" group-title="Deportes",beIN Sports 1 France (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1213" tvg-name="beIN Sports 1 Turk (1080p)" group-title="Deportes",beIN Sports 1 Turk (1080p)
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1214" tvg-name="beIN Sports 2 (720p)" group-title="Deportes",beIN Sports 2 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1216" tvg-name="beIN Sports 2 Turk (1080p)" group-title="Deportes",beIN Sports 2 Turk (1080p)
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1217" tvg-name="beIN Sports 3 (720p)" group-title="Deportes",beIN Sports 3 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1218" tvg-name="beIN Sports 3 Turk (1080p)" group-title="Deportes",beIN Sports 3 Turk (1080p)
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1219" tvg-name="beIN Sports 4 (1080p)" group-title="Deportes",beIN Sports 4 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1220" tvg-name="beIN Sports 4 Turk (1080p)" group-title="Deportes",beIN Sports 4 Turk (1080p)
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1221" tvg-name="beIN Sports 5 (1080p)" group-title="Deportes",beIN Sports 5 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1222" tvg-name="beIN Sports 6 (1080p)" group-title="Deportes",beIN Sports 6 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1223" tvg-name="beIN Sports 7 (1080p)" group-title="Deportes",beIN Sports 7 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1224" tvg-name="beIN Sports 8 (1080p)" group-title="Deportes",beIN Sports 8 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1225" tvg-name="beIN Sports 9 (1080p)" group-title="Deportes",beIN Sports 9 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1226" tvg-name="beIN Sports (720p)" group-title="Deportes",beIN Sports (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1227" tvg-name="beIN Sports English 1 (1080p)" group-title="Deportes",beIN Sports English 1 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1229" tvg-name="beIN Sports News (1080p)" group-title="Deportes",beIN Sports News (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1230" tvg-name="beIN Sports Xtra 1 (1080p)" group-title="Deportes",beIN Sports Xtra 1 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1231" tvg-name="beIN Sports Xtra 2 (1080p)" group-title="Deportes",beIN Sports Xtra 2 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1232" tvg-name="beIN Sports Xtra 3 (1080p)" group-title="Deportes",beIN Sports Xtra 3 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1233" tvg-name="beIN Sports Xtra 4 (720p)" group-title="Deportes",beIN Sports Xtra 4 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1234" tvg-name="beIN Sports Xtra 5 (720p)" group-title="Deportes",beIN Sports Xtra 5 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1235" tvg-name="beIN Sports Xtra 6 (720p)" group-title="Deportes",beIN Sports Xtra 6 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1236" tvg-name="beIN Sports Xtra 7 (720p)" group-title="Deportes",beIN Sports Xtra 7 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1237" tvg-name="beIN Sports Xtra 8 (720p)" group-title="Deportes",beIN Sports Xtra 8 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1238" tvg-name="beIN Sports Xtra 9 (720p)" group-title="Deportes",beIN Sports Xtra 9 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1239" tvg-name="beIN SPORTS XTRA (1080p)" group-title="Deportes",beIN SPORTS XTRA (1080p)
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1240" tvg-name="beIN SPORTS XTRA en Espanol (1080p)" group-title="Deportes",beIN SPORTS XTRA en Espanol (1080p)
+https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1329" tvg-name="Bicolor+ Premium 2 (720p)" group-title="General",Bicolor+ Premium 2 (720p)
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1330" tvg-name="Bicolor+ Premium 3 (720p)" group-title="General",Bicolor+ Premium 3 (720p)
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1331" tvg-name="Bicolor+ Premium [Geo-blocked]" group-title="General",Bicolor+ Premium [Geo-blocked]
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_1811" tvg-name="Canal Showsport (720p)" group-title="Deportes",Canal Showsport (720p)
+https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_2001" tvg-name="CBS Sports Golazo Network (720p)" group-title="Deportes",CBS Sports Golazo Network (720p)
+https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_2002" tvg-name="CBS Sports HQ (720p)" group-title="Deportes",CBS Sports HQ (720p)
+https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_2037" tvg-name="CCTV-Golf & Tennis (1080p)" group-title="Deportes",CCTV-Golf & Tennis (1080p)
+http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
+
+#EXTINF:-1 tvg-id="dlhd_2040" tvg-name="CCTV-Storm Football (1080p)" group-title="General",CCTV-Storm Football (1080p)
+http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
+
+#EXTINF:-1 tvg-id="dlhd_2052" tvg-name="CDN Deportes (720p)" group-title="General",CDN Deportes (720p)
+https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_2322" tvg-name="Claro Sports (1080p)" group-title="Deportes",Claro Sports (1080p)
+http://45.171.64.30:6060/play/a00w/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_2518" tvg-name="Cricket Gold (1080p)" group-title="General",Cricket Gold (1080p)
+https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_2554" tvg-name="CT Sport (720p)" group-title="Deportes",CT Sport (720p)
+http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_2651" tvg-name="DAZN 1 Spain" group-title="Deportes",DAZN 1 Spain
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_2652" tvg-name="DAZN 3 Spain (1080p)" group-title="Deportes",DAZN 3 Spain (1080p)
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_2653" tvg-name="DAZN Combat (684p)" group-title="Deportes",DAZN Combat (684p)
+https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_2654" tvg-name="DAZN Darts x Pluto TV" group-title="Deportes",DAZN Darts x Pluto TV
+https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_2655" tvg-name="DAZN F1 (1080p)" group-title="Deportes",DAZN F1 (1080p)
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_2656" tvg-name="DAZN Heldinnen x Pluto TV" group-title="Deportes",DAZN Heldinnen x Pluto TV
+https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_2682" tvg-name="DD Sports (1080p)" group-title="Deportes",DD Sports (1080p)
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_2683" tvg-name="DD Sports HD (1080p)" group-title="Deportes",DD Sports HD (1080p)
+https://cdn.pishow.tv/ott/live/1161/master.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_2946" tvg-name="DSports Uruguay Premium (1080p)" group-title="Deportes",DSports Uruguay Premium (1080p)
+http://186.33.57.100:8000/play/a2o3/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3053" tvg-name="El Canal del Futbol (576p)" group-title="General",El Canal del Futbol (576p)
+http://186.33.57.100:8000/play/a2bk/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3172" tvg-name="ESPN 2 (1080p)" group-title="Deportes",ESPN 2 (1080p)
+http://23.237.104.27:8080/USA_ESPN2/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3173" tvg-name="ESPN 2 HD (720p)" group-title="Deportes",ESPN 2 HD (720p)
+http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3174" tvg-name="ESPN 2 Latin America Colombia (1080p)" group-title="Deportes",ESPN 2 Latin America Colombia (1080p)
+http://38.211.118.56:50002/play/a0fa/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3176" tvg-name="ESPN 3 Latin America (1080p)" group-title="Deportes",ESPN 3 Latin America (1080p)
+http://38.250.174.39:8199/play/a01l/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3178" tvg-name="ESPN 4 Latin America (1080p)" group-title="Deportes",ESPN 4 Latin America (1080p)
+http://38.250.174.39:8199/play/a03i/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3180" tvg-name="ESPN 6 Latin America (1080p)" group-title="Deportes",ESPN 6 Latin America (1080p)
+http://38.250.174.39:8199/play/a01a/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3181" tvg-name="ESPN8: The Ocho (1080p)" group-title="Deportes",ESPN8: The Ocho (1080p)
+https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3183" tvg-name="ESPN (United States) (1080p)" group-title="Deportes",ESPN (United States) (1080p)
+http://23.237.104.27:8080/USA_ESPN1/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3184" tvg-name="ESPN (United States) HD (720p)" group-title="Deportes",ESPN (United States) HD (720p)
+http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3185" tvg-name="ESPN Deportes (1080p)" group-title="Deportes",ESPN Deportes (1080p)
+http://168.228.194.242:48002/play/a0of/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3186" tvg-name="ESPN Latin America Colombia (1080p)" group-title="Deportes",ESPN Latin America Colombia (1080p)
+http://181.78.211.244:8005/play/a08q/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3187" tvg-name="ESPN Premium HD" group-title="Deportes",ESPN Premium HD
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3188" tvg-name="ESPNU (720p)" group-title="Deportes",ESPNU (720p)
+http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3189" tvg-name="ESPNU HD (720p)" group-title="Deportes",ESPNU HD (720p)
+http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3192" tvg-name="Esport3 Originals (1080p) [Not 24/7]" group-title="Deportes",Esport3 Originals (1080p) [Not 24/7]
+https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3193" tvg-name="eSports Max TV (1080p)" group-title="Deportes",eSports Max TV (1080p)
+https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3256" tvg-name="Eurosport 1 (1080p)" group-title="Deportes",Eurosport 1 (1080p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3257" tvg-name="Eurosport 1 Bulgaria" group-title="Deportes",Eurosport 1 Bulgaria
+http://213.91.179.28:8000/play/a05y
+
+#EXTINF:-1 tvg-id="dlhd_3258" tvg-name="Eurosport 1 Czechia" group-title="Deportes",Eurosport 1 Czechia
+http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3259" tvg-name="Eurosport 1 Germany" group-title="Deportes",Eurosport 1 Germany
+http://90.183.52.46:4000/play/a06v/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3260" tvg-name="Eurosport 1 Hungary" group-title="Deportes",Eurosport 1 Hungary
+http://88.212.7.14/live/esp1_hun/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3261" tvg-name="Eurosport 1 Italy (720p)" group-title="Deportes",Eurosport 1 Italy (720p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3264" tvg-name="Eurosport 1 Russia (1080p)" group-title="Deportes",Eurosport 1 Russia (1080p)
+https://s7.iptv-24.net/1439/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3266" tvg-name="Eurosport 1 UK (720p)" group-title="Deportes",Eurosport 1 UK (720p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3268" tvg-name="Eurosport 2 (1080p)" group-title="Deportes",Eurosport 2 (1080p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3269" tvg-name="Eurosport 2 Bulgaria" group-title="Deportes",Eurosport 2 Bulgaria
+http://213.91.179.28:8000/play/a04b
+
+#EXTINF:-1 tvg-id="dlhd_3270" tvg-name="Eurosport 2 Czechia" group-title="Deportes",Eurosport 2 Czechia
+http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3271" tvg-name="Eurosport 2 Hungary" group-title="Deportes",Eurosport 2 Hungary
+http://88.212.7.14/live/esp2_hun/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3272" tvg-name="Eurosport 2 Italy (540p)" group-title="Deportes",Eurosport 2 Italy (540p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3275" tvg-name="Eurosport 2 Russia (1080p)" group-title="Deportes",Eurosport 2 Russia (1080p)
+https://s7.iptv-24.net/1452/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3277" tvg-name="Eurosport 2 UK (540p)" group-title="Deportes",Eurosport 2 UK (540p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3280" tvg-name="Eurovision Sport (1080p)" group-title="Deportes",Eurovision Sport (1080p)
+https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3323" tvg-name="F1 Channel (1080p) [Geo-blocked]" group-title="Deportes",F1 Channel (1080p) [Geo-blocked]
+https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3324" tvg-name="F10 HD (1080p) [Geo-blocked]" group-title="Deportes",F10 HD (1080p) [Geo-blocked]
+https://tv2.bitstreaming.net:3235/multi_live/play.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3396" tvg-name="FIFA+ (1080p)" group-title="General",FIFA+ (1080p)
+https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3397" tvg-name="FIFA+ French (720p)" group-title="General",FIFA+ French (720p)
+https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX0ZJRkFQbHVzRnJlbmNoX0hMUw/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3398" tvg-name="FIFA+ German (720p)" group-title="General",FIFA+ German (720p)
+https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3399" tvg-name="FIFA+ Hispanic America (720p)" group-title="General",FIFA+ Hispanic America (720p)
+https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3400" tvg-name="FIFA+ Italy (720p)" group-title="General",FIFA+ Italy (720p)
+https://5d95f7d7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWl0X0ZJRkFQbHVzSXRhbGlhbl9ITFM/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3401" tvg-name="FIFA+ Portuguese (720p)" group-title="General",FIFA+ Portuguese (720p)
+https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3402" tvg-name="FIFA+ Spain (720p)" group-title="España & Latam",FIFA+ Spain (720p)
+https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3403" tvg-name="FIFA+ United States (720p)" group-title="General",FIFA+ United States (720p)
+https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3404" tvg-name="FIFA+ Women (720p)" group-title="General",FIFA+ Women (720p)
+https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3406" tvg-name="FightBox HD" group-title="Deportes",FightBox HD
+https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3407" tvg-name="FightBox Rossiya" group-title="Deportes",FightBox Rossiya
+http://194.213.121.1:4321/udp/228.0.0.229:1234
+
+#EXTINF:-1 tvg-id="dlhd_3448" tvg-name="FloRacing (1080p)" group-title="Deportes",FloRacing (1080p)
+https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3526" tvg-name="Fox Deportes (720p)" group-title="USA & UK Networks",Fox Deportes (720p)
+https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3530" tvg-name="Fox Sports 1 (720p)" group-title="Deportes",Fox Sports 1 (720p)
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3531" tvg-name="Fox Sports 2 (1080p)" group-title="Deportes",Fox Sports 2 (1080p)
+http://23.237.104.27:8080/USA_FS1/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3533" tvg-name="Fox Sports News (1080p)" group-title="Deportes",Fox Sports News (1080p)
+https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3587" tvg-name="FTF Sports (720p)" group-title="Deportes",FTF Sports (720p)
+https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3592" tvg-name="Fubo Sports Network (1080p)" group-title="Deportes",Fubo Sports Network (1080p)
+https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3593" tvg-name="Fubo Sports Network HD (1080p)" group-title="Deportes",Fubo Sports Network HD (1080p)
+http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test
+
+#EXTINF:-1 tvg-id="dlhd_3610" tvg-name="Futbol (1080p)" group-title="General",Futbol (1080p)
+http://185.121.1.163:8083/FootballHD/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3711" tvg-name="Glory Kickboxing Poland (720p)" group-title="Deportes",Glory Kickboxing Poland (720p)
+https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3753" tvg-name="Golf Channel (Czech Republic)" group-title="Deportes",Golf Channel (Czech Republic)
+https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3755" tvg-name="Golf Channel Latin America (1080p)" group-title="Deportes",Golf Channel Latin America (1080p)
+http://15.204.246.24:8080/GolfChannelHD/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_3880" tvg-name="Hard Knocks Fighting Championship (720p)" group-title="Deportes",Hard Knocks Fighting Championship (720p)
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883037
+
+#EXTINF:-1 tvg-id="dlhd_3893" tvg-name="HBCU-GO Sports (720p)" group-title="Deportes",HBCU-GO Sports (720p)
+https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_4357" tvg-name="ITV Deportes (720p)" group-title="General",ITV Deportes (720p)
+https://thm-it-roku.otteravision.com/thm/it/it.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_4454" tvg-name="Jordan Sport (1080p) [Geo-blocked]" group-title="Deportes",Jordan Sport (1080p) [Geo-blocked]
+https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_5046" tvg-name="M Sports (1080p)" group-title="Deportes",M Sports (1080p)
+https://cdn.rabta.stream/M-Sports/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_5298" tvg-name="MEGOGO Sport" group-title="Deportes",MEGOGO Sport
+http://194.213.121.1:4321/udp/228.0.0.19:1234
+
+#EXTINF:-1 tvg-id="dlhd_5430" tvg-name="MLB (720p)" group-title="Deportes",MLB (720p)
+https://jmp2.uk/plu-5e66968a70f34c0007d050be.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_5435" tvg-name="MNB Sport (1080p)" group-title="Deportes",MNB Sport (1080p)
+https://live.mnb.mn/hls/mnb_sport.stream.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_5480" tvg-name="More Than Sports TV (1080p)" group-title="Deportes",More Than Sports TV (1080p)
+https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_5527" tvg-name="MRTV Sports [Not 24/7]" group-title="Deportes",MRTV Sports [Not 24/7]
+https://mrtvott.com/cache/MRTV-SPORT/master.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_5759" tvg-name="NBA AntenaPlay (576p)" group-title="Deportes",NBA AntenaPlay (576p)
+https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_5760" tvg-name="NBA TV (720p)" group-title="Deportes",NBA TV (720p)
+http://23.237.104.106:8080/USA_NBA/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_5761" tvg-name="NBA TV Canada (1080p)" group-title="Deportes",NBA TV Canada (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_5791" tvg-name="NBC Sports NOW (1080p)" group-title="Deportes",NBC Sports NOW (1080p)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
+
+#EXTINF:-1 tvg-id="dlhd_5930" tvg-name="NFL Channel (720p)" group-title="Deportes",NFL Channel (720p)
+https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_5931" tvg-name="NFL Network (1080p)" group-title="Deportes",NFL Network (1080p)
+http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_5939" tvg-name="NHK World Premium (720p)" group-title="General",NHK World Premium (720p)
+https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_5942" tvg-name="NHL AntenaPlay (576p) [Not 24/7]" group-title="Deportes",NHL AntenaPlay (576p) [Not 24/7]
+https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_5943" tvg-name="NHL Network (1080p)" group-title="Deportes",NHL Network (1080p)
+https://nhl-firetv.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_6101" tvg-name="NRT Sport" group-title="Deportes",NRT Sport
+https://andam.uk/ytlive/nrtsport/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_6237" tvg-name="Oman Sports TV (1080p) [Not 24/7]" group-title="Deportes",Oman Sports TV (1080p) [Not 24/7]
+https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_6278" tvg-name="ON Sports HD (720p)" group-title="Deportes",ON Sports HD (720p)
+http://antm.dynu.net:14285/rtp/232.84.1.208:9222
+
+#EXTINF:-1 tvg-id="dlhd_6279" tvg-name="ON Sports+ (720p)" group-title="Deportes",ON Sports+ (720p)
+http://antm.dynu.net:14285/rtp/232.84.1.220:9294
+
+#EXTINF:-1 tvg-id="dlhd_6346" tvg-name="ORF Sport+" group-title="Deportes",ORF Sport+
+https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_6537" tvg-name="Persiana Fight" group-title="Deportes",Persiana Fight
+https://fighthls.persiana.live/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_6706" tvg-name="Pluto TV Deportes" group-title="General",Pluto TV Deportes
+https://jmp2.uk/plu-5dcde07af1c85b0009b18651.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_6719" tvg-name="Pluto TV E-Sports" group-title="Deportes",Pluto TV E-Sports
+https://jmp2.uk/plu-5ff3934600d4c7000733ff49.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_6721" tvg-name="Pluto TV Esportes" group-title="Deportes",Pluto TV Esportes
+https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_6897" tvg-name="Pluto TV Sport (Germany)" group-title="Deportes",Pluto TV Sport (Germany)
+https://jmp2.uk/plu-608030eff4b6f70007e1684c.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_6898" tvg-name="Pluto TV Sport (Sweden)" group-title="Deportes",Pluto TV Sport (Sweden)
+https://jmp2.uk/plu-62cd74e38f6f0d000798cd93.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_6899" tvg-name="Pluto TV Sport (Sweden) DK" group-title="Deportes",Pluto TV Sport (Sweden) DK
+https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_6900" tvg-name="Pluto TV Sport (Sweden) NO" group-title="Deportes",Pluto TV Sport (Sweden) NO
+https://jmp2.uk/plu-6357f33cb51d2d00077927c6.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_7030" tvg-name="Premier Sports 1 (1080p)" group-title="Deportes",Premier Sports 1 (1080p)
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_7031" tvg-name="Premier Sports 2 (Ireland) (720p)" group-title="Deportes",Premier Sports 2 (Ireland) (720p)
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_7032" tvg-name="Premier Sports 2 (Philippines) (1080p)" group-title="Deportes",Premier Sports 2 (Philippines) (1080p)
+https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_7033" tvg-name="Premier Sports (1080p)" group-title="Deportes",Premier Sports (1080p)
+https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_7046" tvg-name="Prima Sport 1 (576p)" group-title="Deportes",Prima Sport 1 (576p)
+http://91.235.165.117:8001/play/a07x/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_7047" tvg-name="Prima Sport 2 (576p)" group-title="Deportes",Prima Sport 2 (576p)
+http://91.235.165.117:8001/play/a07y/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_7048" tvg-name="Prima Sport 3 (576p)" group-title="Deportes",Prima Sport 3 (576p)
+http://91.235.165.117:8001/play/a07z/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_7049" tvg-name="Prima Sport 4 (576p)" group-title="Deportes",Prima Sport 4 (576p)
+http://91.235.165.117:8001/play/a080/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_7051" tvg-name="Prima Sport 5 HD (1080i)" group-title="Deportes",Prima Sport 5 HD (1080i)
+http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_7052" tvg-name="Prima Sport Czechia" group-title="Deportes",Prima Sport Czechia
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
+
+#EXTINF:-1 tvg-id="dlhd_7156" tvg-name="QazSport (480p) [Geo-blocked]" group-title="Deportes",QazSport (480p) [Geo-blocked]
+https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_7348" tvg-name="Radio TV Serie A" group-title="Música",Radio TV Serie A
+https://tinyurl.com/RadioTVSerieA
+
+#EXTINF:-1 tvg-id="dlhd_7396" tvg-name="Rai Premium (1080p)" group-title="General",Rai Premium (1080p)
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-premium/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_7398" tvg-name="Rai Sport (1080p)" group-title="Deportes",Rai Sport (1080p)
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_7473" tvg-name="Realitatea Sportiva (720p)" group-title="Deportes",Realitatea Sportiva (720p)
+https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_7623" tvg-name="RMC Sport 1 (1080p)" group-title="Deportes",RMC Sport 1 (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_7923" tvg-name="San Marino RTV Sport (720p)" group-title="Deportes",San Marino RTV Sport (720p)
+https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch02/smil:ch-02.smil/master.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8063" tvg-name="Setanta Sports 3 (1080p)" group-title="Deportes",Setanta Sports 3 (1080p)
+http://85.117.61.84/setanta3/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8064" tvg-name="Setanta Sports+ Georgia (1080p)" group-title="Deportes",Setanta Sports+ Georgia (1080p)
+http://85.117.61.84/setanta2/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8220" tvg-name="Sky Racing 1 (720p)" group-title="Deportes",Sky Racing 1 (720p)
+https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8223" tvg-name="Sky Sport Max (1080p)" group-title="Deportes",Sky Sport Max (1080p)
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8224" tvg-name="Sky Sport Moto GP (1080p)" group-title="Deportes",Sky Sport Moto GP (1080p)
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8225" tvg-name="Sky Sport Tennis (Italy) (1080p)" group-title="Deportes",Sky Sport Tennis (Italy) (1080p)
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8226" tvg-name="Sky Sport Uno (1080p)" group-title="Deportes",Sky Sport Uno (1080p)
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8382" tvg-name="Sport1 (Czech Republic) HD" group-title="Deportes",Sport1 (Czech Republic) HD
+http://88.212.7.14/live/sport1_cz_avc_25p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8383" tvg-name="Sport1 (Germany) (540p)" group-title="Deportes",Sport1 (Germany) (540p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8385" tvg-name="Sport2 HD" group-title="Deportes",Sport2 HD
+http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8388" tvg-name="Sport (Slovakia) (1080p)" group-title="Deportes",Sport (Slovakia) (1080p)
+http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8389" tvg-name="Sport Extra (576p)" group-title="Deportes",Sport Extra (576p)
+http://91.235.165.117:8001/play/a087/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8390" tvg-name="Sport Total FM (576i)" group-title="Deportes",Sport Total FM (576i)
+https://livesptfm.com/SPTFM/Live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8393" tvg-name="Sportitalia (1080p)" group-title="Deportes",Sportitalia (1080p)
+https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8395" tvg-name="Sportitalia Solocalcio (1080p)" group-title="Deportes",Sportitalia Solocalcio (1080p)
+https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8396" tvg-name="Sportivnyy (1080p)" group-title="Deportes",Sportivnyy (1080p)
+https://live-3.otcnet.ru/sportivny/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8397" tvg-name="Sports First TV (1080p)" group-title="Deportes",Sports First TV (1080p)
+https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8398" tvg-name="Sports Television (1080p) [Not 24/7]" group-title="Deportes",Sports Television (1080p) [Not 24/7]
+https://live.koryocdn.org/sports/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8399" tvg-name="SportsGrid (1080p)" group-title="Deportes",SportsGrid (1080p)
+https://sportsgrid-tribal.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8439" tvg-name="Star Sports Khel (1080p)" group-title="Deportes",Star Sports Khel (1080p)
+http://103.175.73.12:8080/live/151/151_0.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8512" tvg-name="Strongman Champions League (1080p)" group-title="General",Strongman Champions League (1080p)
+https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8656" tvg-name="Swerve Sports (720p)" group-title="Deportes",Swerve Sports (720p)
+https://a-cdn.klowdtv.com/live3/swervewomenssports_720p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8679" tvg-name="T Sports 7 (240p)" group-title="Deportes",T Sports 7 (240p)
+https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8700" tvg-name="talkSPORT (1080p)" group-title="Deportes",talkSPORT (1080p)
+https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8712" tvg-name="TAP Sports (1080p) [Geo-blocked]" group-title="Deportes",TAP Sports (1080p) [Geo-blocked]
+https://amg19223-amg19223c2-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c2-amgplt0351/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8915" tvg-name="Telemundo Corpus Christi (720p)" group-title="General",Telemundo Corpus Christi (720p)
+https://content.uplynk.com/channel/b6a96ed39d694ae1b738faa98cf7dd3f.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8916" tvg-name="Telemundo Internacional (1080p)" group-title="General",Telemundo Internacional (1080p)
+http://138.121.15.230:9002/TELEMUNDO/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8917" tvg-name="Telemundo Internacional Central America (1080p)" group-title="General",Telemundo Internacional Central America (1080p)
+http://190.60.46.156:8089/TELEMUNDO/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_8918" tvg-name="Telemundo Telenovelas Clasicas" group-title="General",Telemundo Telenovelas Clasicas
+https://jmp2.uk/plu-5cf96cc422df39f1a338d165.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9020" tvg-name="Tennis Channel 2 (1080p)" group-title="Deportes",Tennis Channel 2 (1080p)
+https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9021" tvg-name="Tennis Channel (1080p)" group-title="Deportes",Tennis Channel (1080p)
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9022" tvg-name="Tennis Channel +2 (720p)" group-title="Deportes",Tennis Channel +2 (720p)
+https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9035" tvg-name="TF1 (1080p)" group-title="Deportes",TF1 (1080p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9036" tvg-name="TF1 Series Films (1080p)" group-title="Deportes",TF1 Series Films (1080p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9163" tvg-name="Tigo Sports (Bolivia) (1080p)" group-title="Deportes",Tigo Sports (Bolivia) (1080p)
+http://186.33.57.100:8000/play/a27r/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9164" tvg-name="Tigo Sports (Honduras) (1080p)" group-title="Deportes",Tigo Sports (Honduras) (1080p)
+http://186.33.57.100:8000/play/a2r7/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9186" tvg-name="Tivibu Spor (1080p)" group-title="General",Tivibu Spor (1080p)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9239" tvg-name="TNT Sports Premium ArgentinaHD (1080p)" group-title="Deportes",TNT Sports Premium ArgentinaHD (1080p)
+http://181.78.79.131:8000/play/a0q9
+
+#EXTINF:-1 tvg-id="dlhd_9299" tvg-name="TR Sport (480p)" group-title="Deportes",TR Sport (480p)
+https://livetr.teleromagna.it/mia/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9302" tvg-name="Trace Sport Stars (1080p)" group-title="Deportes",Trace Sport Stars (1080p)
+https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9361" tvg-name="TRT Spor Yildiz (1440p) [Geo-blocked]" group-title="General",TRT Spor Yildiz (1440p) [Geo-blocked]
+https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
+
+#EXTINF:-1 tvg-id="dlhd_9380" tvg-name="TSN The Ocho (1080p)" group-title="General",TSN The Ocho (1080p)
+https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9387" tvg-name="Tu Universo TV (720p)" group-title="General",Tu Universo TV (720p)
+https://5bf8041cb3fed.streamlock.net/TUUNIVERSOTV/TUUNIVERSOTV/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9389" tvg-name="TUDN (United States) (1080p) [Geo-blocked]" group-title="General",TUDN (United States) (1080p) [Geo-blocked]
+https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9403" tvg-name="Turkmenistan Sport (406p) [Not 24/7]" group-title="Deportes",Turkmenistan Sport (406p) [Not 24/7]
+https://alpha.tv.online.tm/hls/ch004.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9438" tvg-name="TV4 Sport Live 1 (1080p)" group-title="Deportes",TV4 Sport Live 1 (1080p)
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_1/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9439" tvg-name="TV4 Sport Live 2 (1080p)" group-title="Deportes",TV4 Sport Live 2 (1080p)
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_2/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9440" tvg-name="TV4 Sport Live 3 (720p)" group-title="Deportes",TV4 Sport Live 3 (720p)
+http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_3/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9441" tvg-name="TV4 Sport Live 4 (720p)" group-title="Deportes",TV4 Sport Live 4 (720p)
+http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9442" tvg-name="TV4 Sportkanalen" group-title="Deportes",TV4 Sportkanalen
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sportkanalen/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9443" tvg-name="TV4 Tennis (1080p)" group-title="Deportes",TV4 Tennis (1080p)
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9606" tvg-name="TV Golfo Uraba" group-title="Deportes",TV Golfo Uraba
+https://stmv7.voxtvhd.com.br/golfo/golfo/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9948" tvg-name="TVR Sport (1440p)" group-title="Deportes",TVR Sport (1440p)
+https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9990" tvg-name="TVS Boxing (360p)" group-title="Deportes",TVS Boxing (360p)
+https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_9993" tvg-name="TVS Classic Sports (360p)" group-title="Deportes",TVS Classic Sports (360p)
+https://rpn.bozztv.com/gusa/gusa-tvs/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10007" tvg-name="TVS Pinball Network (480p)" group-title="Deportes",TVS Pinball Network (480p)
+https://rpn.bozztv.com/gusa/gusa-TVSCartoonNetwork/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10011" tvg-name="TVS Sports (720p) [Not 24/7]" group-title="Deportes",TVS Sports (720p) [Not 24/7]
+https://rpn.bozztv.com/gusa/gusa-tvssports/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10012" tvg-name="TVS Sports Bureau (720p)" group-title="Deportes",TVS Sports Bureau (720p)
+https://rpn.bozztv.com/gusa/gusa-tvssportsbureau/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10021" tvg-name="TVS Women Sports (720p)" group-title="Deportes",TVS Women Sports (720p)
+https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10047" tvg-name="TyC Sports (1080p)" group-title="Deportes",TyC Sports (1080p)
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10048" tvg-name="TyC Sports USA" group-title="Deportes",TyC Sports USA
+http://45.170.130.224:8000/play/a020/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10152" tvg-name="USA Network Latin America (1080p)" group-title="España & Latam",USA Network Latin America (1080p)
+http://138.121.15.230:9002/USA/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10177" tvg-name="V Sport Golf (540p)" group-title="Deportes",V Sport Golf (540p)
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10178" tvg-name="V Sport Motor (1080p)" group-title="Deportes",V Sport Motor (1080p)
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10179" tvg-name="V Sport Vinter (1080p)" group-title="Deportes",V Sport Vinter (1080p)
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10357" tvg-name="Volleyball (1080p)" group-title="General",Volleyball (1080p)
+https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10406" tvg-name="W-Sport" group-title="Deportes",W-Sport
+http://88.212.7.14/live/wsport_atk/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10508" tvg-name="Willow Sports (1080p)" group-title="Deportes",Willow Sports (1080p)
+https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10510" tvg-name="Win Sports (1080p)" group-title="Deportes",Win Sports (1080p)
+http://138.121.15.230:9002/WIN-SPORT/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10511" tvg-name="Win+ Futbol (1080p)" group-title="General",Win+ Futbol (1080p)
+http://190.61.42.218:9000/play/a01s/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10523" tvg-name="Women's Sports Network (1080p)" group-title="Deportes",Women's Sports Network (1080p)
+https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10533" tvg-name="World of Freesports (1080p)" group-title="Deportes",World of Freesports (1080p)
+https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10585" tvg-name="Xsports (576i)" group-title="Deportes",Xsports (576i)
+http://186.219.52.187/zoomoo/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10706" tvg-name="Ziggo Sport 2 (1080p)" group-title="Deportes",Ziggo Sport 2 (1080p)
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_2/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10707" tvg-name="Ziggo Sport 3 (1080p)" group-title="Deportes",Ziggo Sport 3 (1080p)
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_3/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10708" tvg-name="Ziggo Sport 4 (720p)" group-title="Deportes",Ziggo Sport 4 (720p)
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_4/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10709" tvg-name="Ziggo Sport 5 (720p)" group-title="Deportes",Ziggo Sport 5 (720p)
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_5/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10710" tvg-name="Ziggo Sport 6 (1080p)" group-title="Deportes",Ziggo Sport 6 (1080p)
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_6/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10711" tvg-name="Ziggo Sport SD (1080p)" group-title="Deportes",Ziggo Sport SD (1080p)
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_1/index.m3u8
+
+#EXTINF:-1 tvg-id="dlhd_10721" tvg-name="Zona DAZN (1080p)" group-title="Deportes",Zona DAZN (1080p)
+http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8
