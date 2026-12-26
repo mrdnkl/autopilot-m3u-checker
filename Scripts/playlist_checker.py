@@ -16,6 +16,8 @@ from urllib.request import Request, urlopen
 # Add any number of remote M3U, M3U8, or plain-text URL-list sources here.
 PLAYLIST_SOURCES = [
     "https://iptv-org.github.io/iptv/index.m3u",
+    "https://raw.githubusercontent.com/MohammadKobirShah/AynaOTT-M3U/refs/heads/main/output/aynaott_live.m3u",
+    "https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott.m3u", 
 ]
 
 # Set each category to True to include it or False to exclude it.
@@ -69,7 +71,7 @@ BLACKLISTED_DOMAINS = ()
 # When non-empty, only these domains and their subdomains are included/checked.
 # Leave empty to allow streams from any domain.
 # Format: ("69.69.69.69","example.com",)
-ALLOWLISTED_DOMAINS = ("aynaott.com","omxx.net",)
+ALLOWLISTED_DOMAINS = ("aynaott.com","cdn-redge.media","amagi.tv","antik.sk","omxx.net","brightcove.com","bhtelecom.ba",)
 REQUEST_TIMEOUT = 25
 MAX_WORKERS = 12
 MAX_ATTEMPTS = 3
