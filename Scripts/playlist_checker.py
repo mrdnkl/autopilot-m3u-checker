@@ -61,7 +61,7 @@ CATEGORY_KEYWORDS = {
 
 OUTPUT_DIRECTORY = "Outputs"
 # Set True for generated all playlist output.
-GENERATE_COMBINED_PLAYLIST = False
+GENERATE_COMBINED_PLAYLIST = True
 COMBINED_OUTPUT_FILE = "live_combined.m3u"
 # Hostnames whose streams are included without reachability checks.
 # Format: ("69.69.69.69","example.com",)
