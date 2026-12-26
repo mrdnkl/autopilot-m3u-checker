@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+        group: live-playlist-update
+        cancel-in-progress: false
+        
 jobs:
   check-live-playlists:
     runs-on: ubuntu-latest
@@ -23,9 +27,6 @@ jobs:
 
       - name: Check and update live playlist
         run: python Scripts/playlist_checker_v2.py
-        concurrency:
-        group: live-playlist-update
-        cancel-in-progress: false
 
       - name: Commit and push live playlist
         run: |
